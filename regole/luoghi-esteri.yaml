@@ -1,0 +1,86 @@
+# Toponimi esteri nella lingua del paese seguiti, tra parentesi, dal nome italiano: «Paris (Parigi)».
+# Le forme nude della Guida («Paris», «London») restano accettate. Vince su luoghi.yaml, che è rigenerato da
+# strumenti/collaudo/popola-luoghi.ts: per questo l'overlay sta in un file a parte.
+# Formato come luoghi.yaml: forma citata: forma normalizzata (una voce identica segna un luogo canonico).
+Parigi: "Paris (Parigi)"
+"Paris (Parigi)": "Paris (Parigi)"
+Paris: Paris
+Londra: "London (Londra)"
+"London (Londra)": "London (Londra)"
+London: London
+Berlino: "Berlin (Berlino)"
+"Berlin (Berlino)": "Berlin (Berlino)"
+Berlin: Berlin
+Vienna: "Wien (Vienna)"
+"Wien (Vienna)": "Wien (Vienna)"
+Wien: Wien
+Lisbona: "Lisboa (Lisbona)"
+"Lisboa (Lisbona)": "Lisboa (Lisbona)"
+Lisboa: Lisboa
+Ginevra: "Genève (Ginevra)"
+"Genève (Ginevra)": "Genève (Ginevra)"
+Genève: Genève
+Praga: "Praha (Praga)"
+"Praha (Praga)": "Praha (Praga)"
+Praha: Praha
+Colonia: "Köln (Colonia)"
+"Köln (Colonia)": "Köln (Colonia)"
+Köln: Köln
+Norimberga: "Nürnberg (Norimberga)"
+"Nürnberg (Norimberga)": "Nürnberg (Norimberga)"
+Nürnberg: Nürnberg
+Salisburgo: "Salzburg (Salisburgo)"
+"Salzburg (Salisburgo)": "Salzburg (Salisburgo)"
+Salzburg: Salzburg
+Siviglia: "Sevilla (Siviglia)"
+"Sevilla (Siviglia)": "Sevilla (Siviglia)"
+Sevilla: Sevilla
+Saragozza: "Zaragoza (Saragozza)"
+"Zaragoza (Saragozza)": "Zaragoza (Saragozza)"
+Zaragoza: Zaragoza
+Maiorca: "Mallorca (Maiorca)"
+"Mallorca (Maiorca)": "Mallorca (Maiorca)"
+Mallorca: Mallorca
+Atene: "Athína (Atene)"
+"Athína (Atene)": "Athína (Atene)"
+Athína: Athína
+Costantinopoli: "Istanbul (Costantinopoli)"
+"Istanbul (Costantinopoli)": "Istanbul (Costantinopoli)"
+Istanbul: Istanbul
+"Costantinopoli (Istanbul)": "Istanbul (Costantinopoli)"
+Lione: "Lyon (Lione)"
+"Lyon (Lione)": "Lyon (Lione)"
+Lyon: Lyon
+Marsiglia: "Marseille (Marsiglia)"
+"Marseille (Marsiglia)": "Marseille (Marsiglia)"
+Marseille: Marseille
+Avignone: "Avignon (Avignone)"
+"Avignon (Avignone)": "Avignon (Avignone)"
+Avignon: Avignon
+Digione: "Dijon (Digione)"
+"Dijon (Digione)": "Dijon (Digione)"
+Dijon: Dijon
+Strasburgo: "Strasbourg (Strasburgo)"
+"Strasbourg (Strasburgo)": "Strasbourg (Strasburgo)"
+Strasbourg: Strasbourg
+Zurigo: "Zürich (Zurigo)"
+"Zürich (Zurigo)": "Zürich (Zurigo)"
+Zürich: Zürich
+Lucerna: "Luzern (Lucerna)"
+"Luzern (Lucerna)": "Luzern (Lucerna)"
+Luzern: Luzern
+Anversa: "Antwerpen (Anversa)"
+"Antwerpen (Anversa)": "Antwerpen (Anversa)"
+Antwerpen: Antwerpen
+"Augsburg (Augusta)": "Augsburg (Augusta)"
+Augsburg: Augsburg
+"Barcelona (Barcellona)": "Barcelona (Barcellona)"
+Barcelona: Barcelona
+"València (Valenza)": "València (Valenza)"
+València: València
+Valencia: València
+"Dubrovnik (Ragusa)": "Dubrovnik (Ragusa)"
+Dubrovnik: Dubrovnik
+"Irákleio (Candia)": "Irákleio (Candia)"
+Irákleio: Irákleio
+Heraklion: Irákleio

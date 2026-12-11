@@ -1,0 +1,10 @@
+{
+  "luoghi": [
+    { "forma": "Liège", "varianti": ["Liegi", "Liege", "Lüttich"], "paese": "BE", "lat": 50.6326, "lon": 5.5797, "fonte": "prova" },
+    { "forma": "Antignano (Asti)", "varianti": [], "paese": "IT", "provincia": "Asti", "lat": 44.8792, "lon": 8.2406, "fonte": "prova" },
+    { "forma": "Antignano (Livorno)", "varianti": [], "paese": "IT", "provincia": "Livorno", "lat": 43.4903, "lon": 10.3258, "fonte": "prova" },
+    { "forma": "Borgo San Donnino", "varianti": ["Fidenza", "Borgo S. Donnino"], "paese": "IT", "lat": 44.8667, "lon": 10.0667, "fonte": "prova" },
+    { "forma": "San Pietro", "varianti": ["Pieve"], "paese": "IT", "lat": 44.0, "lon": 11.0, "fonte": "prova" },
+    { "forma": "San Paolo", "varianti": ["Pieve"], "paese": "IT", "lat": 45.0, "lon": 12.0, "fonte": "prova" }
+  ]
+}

@@ -1,0 +1,100 @@
+# Regole per campo (Guida alla compilazione del modulo Tab).
+# `ordine: alfabetico` è attivo per soggettario, persone e luoghiCitati (decisione 1/12/2026), mai per luogoProduzione.
+segnatura:
+  descrizione: "Colonna A della Guida alla compilazione"
+  iniziale: "maiuscola"
+altraSegnatura:
+  descrizione: "Colonna B della Guida alla compilazione"
+  separatore: "|"
+titolo:
+  descrizione: "Colonna C della Guida alla compilazione"
+  iniziale: "maiuscola"
+estremoRemoto:
+  descrizione: "Colonna D della Guida alla compilazione"
+estremoRecente:
+  descrizione: "Colonna E della Guida alla compilazione"
+tipologiaSupporto:
+  descrizione: "Colonna F della Guida alla compilazione"
+  iniziale: "minuscola"
+supportoMateriale:
+  descrizione: "Colonna G della Guida alla compilazione"
+  iniziale: "minuscola"
+  separatore: "; "
+  vocabolario: "supporti"
+altezza:
+  descrizione: "Colonna H della Guida alla compilazione"
+  soloNumeri: true
+larghezza:
+  descrizione: "Colonna I della Guida alla compilazione"
+  soloNumeri: true
+tipoNumerazione:
+  descrizione: "Colonna J della Guida alla compilazione"
+  iniziale: "minuscola"
+numerazione:
+  descrizione: "Colonna K della Guida alla compilazione"
+epocaNumerazione:
+  descrizione: "Colonna L della Guida alla compilazione"
+  # niente `iniziale`: con «; » minuscolerebbe il testo libero della seconda voce («XVII sec.» → «xVII sec.»);
+  # «Originale»/«Moderna» li riporta in minuscolo il vocabolario.
+  separatore: "; "
+consistenzaQuantita:
+  descrizione: "Colonna M della Guida alla compilazione"
+  soloNumeri: true
+consistenzaUnita:
+  descrizione: "Colonna N della Guida alla compilazione"
+  iniziale: "minuscola"
+tipologiaDocumentaria:
+  descrizione: "Colonna O della Guida alla compilazione"
+  iniziale: "maiuscola"
+  separatore: "; "
+  vocabolario: "tipologie"
+regesto:
+  descrizione: "Colonna P della Guida alla compilazione"
+  iniziale: "maiuscola"
+  puntoFinale: true
+persone:
+  descrizione: "Colonna Q della Guida alla compilazione"
+  separatore: "|"
+  ordine: "alfabetico"
+luogoConservazione:
+  descrizione: "Colonna R della Guida alla compilazione"
+luogoProduzione:
+  descrizione: "Colonna S della Guida alla compilazione"
+  separatore: "|"
+luoghiCitati:
+  descrizione: "Colonna T della Guida alla compilazione"
+  separatore: "|"
+  ordine: "alfabetico"
+soggettoProduttore:
+  descrizione: "Colonna U della Guida alla compilazione"
+  iniziale: "maiuscola"
+  separatore: "|"
+  vocabolario: "soggetti"
+soggettiCitati:
+  descrizione: "Colonna V della Guida alla compilazione"
+  separatore: "|"
+  vocabolario: "soggetti"
+soggettario:
+  descrizione: "Colonna W della Guida alla compilazione"
+  iniziale: "maiuscola"
+  separatore: "|"
+  vocabolario: "soggettario"
+  ordine: "alfabetico"
+eventi:
+  descrizione: "Colonna X della Guida alla compilazione"
+  iniziale: "maiuscola"
+noteLibere:
+  descrizione: "Colonna Y della Guida alla compilazione"
+  iniziale: "maiuscola"
+  puntoFinale: true
+lingua:
+  descrizione: "Colonna Z della Guida alla compilazione"
+  iniziale: "minuscola"
+  separatore: "; "
+  vocabolario: "lingue"
+manifestIIIF:
+  descrizione: "Colonna AA della Guida alla compilazione"
+  intatto: true
+idImmagine:
+  descrizione: "Colonna AB della Guida alla compilazione"
+  intatto: true

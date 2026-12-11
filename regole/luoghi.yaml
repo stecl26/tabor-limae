@@ -1,0 +1,325 @@
+# Forma citata: forma normalizzata. Una voce identica («Modena: Modena») segna un luogo canonico.
+# Le forme di anagrafe/luoghi.json sono già canoniche e non si ripetono qui, tranne quelle elencate in luoghi-non-canonici.yaml
+# (soprattutto forme straniere). Qui restano le correzioni vere (Liegi → Liège, Valencia → València, ...) e le forme senza
+# coordinate, dalla lista dei luoghi di Trama Lite e dal foglio Napoli ASDNa (vedi strumenti/collaudo/popola-luoghi.ts).
+Acri: Acri
+Afghanistan: Afghanistan
+Agra: Agra
+Ala di Stura: Ala di Stura
+Albania: Albania
+Ales: Ales
+Alger: Alger
+Algeri: Algeri
+Algeria: Algeria
+Alsazia: Alsazia
+Alvernia: Alvernia
+Amburgo: Amburgo
+Andalusia: Andalusia
+Angola: Angola
+Antigua e Barbuda: Antigua e Barbuda
+Anversa: Anversa
+Aquitania: Aquitania
+Ariano Irpino: Ariano Irpino
+Arietta: Arietta
+Armenia: Armenia
+Assia: Assia
+Asturie: Asturie
+Atene: Atene
+Augusta: Augusta
+Aurelia: Aurelia
+Austria: Austria
+Avignone: Avignone
+Azerbaigian: Azerbaigian
+Bamberga: Bamberga
+Banca: Banca
+Barcellona: Barcellona
+Basso: Basso
+Baviera: Baviera
+Bellavista: Bellavista
+Belvedere: Belvedere
+Berlino: Berlino
+Berna: Berna
+Bernaudo: Bernaudo
+Bistrita: Bistrita
+Boemia: Boemia
+Bolivia: Bolivia
+Borgo San Donnino: Borgo San Donnino
+Borgogna: Borgogna
+Borno: Borno
+Breslavia: Breslavia
+Bretagna: Bretagna
+Brunei: Brunei
+Budrio di Correggio: Budrio di Correggio
+Budrione di Carpi: Budrione di Carpi
+Calatafimi-Segesta: Calatafimi-Segesta
+Calliano Monferrato: Calliano Monferrato
+Camerun: Camerun
+Campana Calabra: Campana Calabra
+Candia: Candia
+Cappadocia: Cappadocia
+Castel d'Aldo: Castel d'Aldo
+Castelfranco in Miscano: Castelfranco in Miscano
+Castiglia: Castiglia
+Castiglione: Castiglione
+Castro: Castro
+Catalogna: Catalogna
+Cava: Cava
+Cava dei Tirreni: Cava dei Tirreni
+Cefalo: Cefalo
+Cervino: Cervino
+Chalkida: Chalkida
+Ciad: Ciad
+Colonia: Colonia
+Copenaghen: Copenaghen
+Coreglio: Coreglio
+Corfù: Corfù
+Costa Rica: Costa Rica
+Costantinopoli: Costantinopoli
+Costanza: Costanza
+Cotrone: Cotrone
+Creta: Creta
+Croazia: Croazia
+Cuba: Cuba
+Dalmazia: Dalmazia
+Danzica: Danzica
+Delfinato: Delfinato
+Digione: Digione
+Dominica: Dominica
+Dresda: Dresda
+Durazzo: Durazzo
+Durrës: Durrës
+Ecuador: Ecuador
+Egitto: Egitto
+El Salvador: El Salvador
+Eritrea: Eritrea
+Estremadura: Estremadura
+Fagge: Fagge
+Fantino: Fantino
+Fasana: Fasana
+Fiandre: Fiandre
+Filadelfia: Filadelfia
+Finlandia: Finlandia
+Fontana: Fontana
+Francoforte sul Meno: Francoforte sul Meno
+Franconia: Franconia
+Gabon: Gabon
+Galles: Galles
+Gambia: Gambia
+Georgia: Georgia
+Germania: Germania
+Giamaica: Giamaica
+Giappone: Giappone
+Gibuti: Gibuti
+Giffoni: Giffoni
+Ginevra: Ginevra
+Grecia: Grecia
+Grenada: Grenada
+Guascogna: Guascogna
+Guatemala: Guatemala
+Guinea: Guinea
+Guyana: Guyana
+Heraklion: Irákleio
+Honduras: Honduras
+Indonesia: Indonesia
+Inghilterra: Inghilterra
+Iola: Iola
+Iran: Iran
+Iraq: Iraq
+Irlanda: Irlanda
+Isole Salomone: Isole Salomone
+Istanbul: Istanbul
+Kuwait: Kuwait
+Laura: Laura
+Leida: Leida
+Leone: Leone
+Lepanto: Lepanto
+Levizzano di Baiso: Levizzano di Baiso
+Liberia: Liberia
+Liege: Liège
+Liegi: Liège
+Liegi (Leodien): Liège
+Linguadoca: Linguadoca
+Lione: Lione
+Lipsia: Lipsia
+Lisbona: Lisbona
+Londra: Londra
+Lorena: Lorena
+Losanna: Losanna
+Lota: Lota
+Lotta di Fanano: Lotta di Fanano
+Lubecca: Lubecca
+Lucerna: Lucerna
+Luneburgo: Luneburgo
+Lussemburgo: Lussemburgo
+Madagascar: Madagascar
+Magdeburgo: Magdeburgo
+Maio: Maio
+Maiorca: Maiorca
+Margarita: Margarita
+Marina: Marina
+Marsiglia: Marsiglia
+Mauritania: Mauritania
+Mauritius: Mauritius
+Medina: Medina
+Mesa: Mesa
+Messico: Messico
+Miceno: Miceno
+Milo: Milo
+Miranda: Miranda
+Molina: Molina
+Molino: Molino
+Mongolia: Mongolia
+Montagna sulla strada del vino: Montagna sulla strada del vino
+Monteforte Montese: Monteforte Montese
+Montenegro: Montenegro
+Moravia: Moravia
+Murata: Murata
+Nafpaktos: Nafpaktos
+Namibia: Namibia
+Nauru: Nauru
+Navarra: Navarra
+Nepal: Nepal
+Nicaragua: Nicaragua
+Nicosia: Nicosia
+Niger: Niger
+Nigeria: Nigeria
+Nizza: Nizza
+Nocera: Nocera
+Norimberga: Norimberga
+Normandia: Normandia
+Olanda: Olanda
+Paesi Bassi: Paesi Bassi
+Pakistan: Pakistan
+Palatinato: Palatinato
+Panama: Panama
+Paoli: Paoli
+Paraguay: Paraguay
+Parigi: Parigi
+Passavia: Passavia
+Perù: Perù
+Piccardia: Piccardia
+Pico: Pico
+Piro: Piro
+Policastro: Policastro
+Polonia: Polonia
+Pomerania: Pomerania
+Pontecchio: Pontecchio
+Praga: Praga
+Prastio: Prastio
+Principato Citeriore: Principato Citeriore
+Principato Citra: Principato Citra
+Principato Ulteriore: Principato Ulteriore
+Principato Ultra: Principato Ultra
+Principato di Monaco: Principato di Monaco
+Provenza: Provenza
+Qatar: Qatar
+Quimper: Quimper
+Racalbuto: Racalbuto
+Ragusa: Ragusa
+Reggio Calabria: Reggio Calabria
+Reggio nell'Emilia: Reggio nell'Emilia
+Regina: Regina
+Renania: Renania
+Repubblica del Congo: Repubblica del Congo
+Resina: Resina
+Rialto: Rialto
+Rio: Rio
+Rocchetta di Guiglia: Rocchetta di Guiglia
+Rodano: Rodano
+Rodi: Rodi
+Romania: Romania
+Ronchi di Carpi: Ronchi di Carpi
+Rosario: Rosario
+Ruanda: Ruanda
+Russia: Russia
+Sabina: Sabina
+Salinas: Salinas
+Saline: Saline
+Salisburgo: Salisburgo
+Salto: Salto
+Salvaterra: Salvaterra
+Samo: Samo
+Samoa: Samoa
+San Bartolo: San Bartolo
+San Bernardino: San Bernardino
+San Candido: San Candido
+San Clemente: San Clemente
+San Emilio: San Emilio
+San Gallo: San Gallo
+San Giovanni Valdarno: San Giovanni Valdarno
+San Giuliano: San Giuliano
+San Lorenzo: San Lorenzo
+San Marino: San Marino
+San Martino di Carpi: San Martino di Carpi
+San Nicolò: San Nicolò
+San Paolo: San Paolo
+Sant'Antonio: Sant'Antonio
+Santa Barbara: Santa Barbara
+Santa Croce di Carpi: Santa Croce di Carpi
+Santa Lucia: Santa Lucia
+Santa Maria: Santa Maria
+Santa Marina Salina: Santa Marina Salina
+Santa Marta: Santa Marta
+Santiago di Compostela: Santiago di Compostela
+Saragozza: Saragozza
+Savoia: Savoia
+Scozia: Scozia
+Senegal: Senegal
+Serbia: Serbia
+Serra: Serra
+Sierra Leone: Sierra Leone
+Singapore: Singapore
+Siviglia: Siviglia
+Slesia: Slesia
+Slovenia: Slovenia
+Somalia: Somalia
+Sri Lanka: Sri Lanka
+Stati Uniti: Stati Uniti
+Stettino: Stettino
+Stoccolma: Stoccolma
+Strasburgo: Strasburgo
+Sudan: Sudan
+Suriname: Suriname
+Svevia: Svevia
+Svezia: Svezia
+Svizzera: Svizzera
+São Tomé e Príncipe: São Tomé e Príncipe
+Tailandia: Tailandia
+Taiwan: Taiwan
+Tanger: Tanger
+Tangeri: Tangeri
+Tempe: Tempe
+Terranova: Terranova
+Timor Est: Timor Est
+Tino: Tino
+Tirolo: Tirolo
+Tolone: Tolone
+Tripoli: Tripoli
+Troia: Troia
+Tula: Tula
+Tunis: Tunis
+Tunisi: Tunisi
+Tunisia: Tunisia
+Turingia: Turingia
+Turkmenistan: Turkmenistan
+Ucraina: Ucraina
+Uganda: Uganda
+Urbana: Urbana
+Uruguay: Uruguay
+Valencia: València
+Vanuatu: Vanuatu
+Varna: Varna
+Vestfalia: Vestfalia
+Vienna: Vienna
+Vietnam: Vietnam
+Villafranca Sicula: Villafranca Sicula
+Villafranca Tirrena: Villafranca Tirrena
+Villafranca di Medolla: Villafranca di Medolla
+Wittenberg: Wittenberg
+Yemen: Yemen
+Ypres: Ypres
+Zakynthos: Zakynthos
+Zambia: Zambia
+Zante: Zante
+Zelanda: Zelanda
+Zurigo: Zurigo

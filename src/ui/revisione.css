@@ -1,0 +1,181 @@
+/* Revisione: pagine di lavoro.
+   Una colonna di lettura, un menu laterale di sole parole, righe separate da filetti al posto dei riquadri.
+   Il cremisi compare solo sul pulsante principale e su ciò che è scelto; il verde dice «fatto»; il resto è neutro.
+   Usa le variabili del tema (chiaro e notturno) definite in stile.css. */
+
+.rv {
+  --rv-colonna: 42rem;
+  --rv-s: .875rem;      /* testo piccolo: note, stati */
+  --rv-b: 1rem;         /* testo corrente */
+  --rv-m: 1.125rem;     /* righe da leggere con calma */
+  --rv-t: 1.75rem;      /* titolo di pagina */
+  display: grid;
+  grid-template-columns: 14rem minmax(0, var(--rv-colonna));
+  column-gap: clamp(2rem, 5vw, 4.5rem);
+  justify-content: center;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+
+/* ---- striscia in alto, dopo l'analisi: il file e poco altro ---- */
+.rv-striscia { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; padding: .6rem 0; border-bottom: 1px solid var(--bordo); font-size: var(--rv-s); color: var(--discreto); }
+.rv-striscia strong { color: var(--testo); font-weight: 600; overflow-wrap: anywhere; }
+.rv-striscia .rv-link { margin-left: auto; }
+
+/* ---- menu laterale: cinque parole e un contatore ---- */
+.rv-menu { position: sticky; top: 1.5rem; display: grid; gap: 2rem; }
+.rv-menu > summary { display: none; }
+.rv-passi { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.rv-passo {
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem; width: 100%;
+  padding: .5rem .7rem; border: 0; border-radius: var(--raggio); background: transparent; box-shadow: none;
+  font-size: var(--rv-b); font-weight: 400; text-align: left; color: var(--testo);
+}
+.rv-passo:hover { background: var(--velo); }
+.rv-passo[aria-current="step"] { background: var(--velo2); font-weight: 600; }
+.rv-passo .stato { flex: none; font-size: var(--rv-s); font-weight: 400; color: var(--discreto); }
+.rv-passo.fatto .stato { color: var(--ok-testo); }
+.rv-avanzamento { display: grid; gap: .5rem; padding: 0 .7rem; }
+.rv-avanzamento p { margin: 0; font-size: var(--rv-s); color: var(--discreto); }
+.rv-avanzamento strong { color: var(--testo); font-weight: 600; }
+.rv-barra { height: 4px; border-radius: 2px; background: var(--velo2); overflow: hidden; }
+.rv-barra > span { display: block; height: 100%; background: var(--testo); border-radius: 2px; transition: width .2s ease-out; }
+.rv-barra.completa > span { background: var(--ok); }
+
+/* ---- la pagina ---- */
+.rv-pagina { min-width: 0; padding-bottom: 6rem; }
+.rv-titolo { margin: 0 0 .5rem; font-size: var(--rv-t); line-height: 1.15; font-weight: 700; letter-spacing: -.01em; text-wrap: balance; }
+.rv-titolo:focus { outline: none; }
+.rv-titolo:focus-visible { outline: 2px solid var(--accento); outline-offset: 4px; }
+.rv-lead { margin: 0 0 2rem; max-width: 60ch; font-size: var(--rv-m); line-height: 1.45; color: var(--discreto); }
+.rv-lead strong { color: var(--testo); font-weight: 600; }
+.rv-sezione + .rv-sezione { margin-top: 2.5rem; }
+.rv-sezione > h4 { margin: 0 0 .6rem; font-size: var(--rv-b); font-weight: 600; }
+
+/* ---- pulsanti: uno solo pieno per pagina; gli altri hanno il filetto o sono parole ---- */
+.rv-bt {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 2.5rem; padding: .5rem 1.1rem; border: 1px solid var(--bordo-forte); border-radius: var(--raggio);
+  background: var(--pannello); box-shadow: none; color: var(--testo); font-size: var(--rv-b); font-weight: 600; line-height: 1.2;
+}
+.rv-bt:hover { background: var(--velo2); }
+.rv-bt.primario { background: var(--accento-fondo); border-color: var(--accento-fondo); color: var(--su-accento); }
+.rv-bt.primario:hover { background: var(--accento-hover); border-color: var(--accento-hover); }
+.rv-bt[aria-pressed="true"], .rv-bt.scelto { background: var(--accento-fondo); border-color: var(--accento-fondo); color: var(--su-accento); }
+.rv-link {
+  display: inline; min-height: 0; padding: 0; border: 0; border-radius: 2px; background: transparent; box-shadow: none;
+  font-size: inherit; font-weight: 600; color: var(--accento); text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px;
+}
+.rv-link:hover { background: transparent; text-decoration-thickness: 2px; }
+.ico { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---- interruttore a due voci (Per tipo | Per busta) ---- */
+.rv-interruttore { display: inline-flex; gap: 2px; padding: 2px; border-radius: 8px; background: var(--velo2); }
+.rv-interruttore button { min-height: 2.25rem; padding: .3rem 1rem; border: 0; border-radius: 6px; background: transparent; box-shadow: none; font-size: var(--rv-b); font-weight: 600; color: var(--discreto); }
+.rv-interruttore button:hover { background: transparent; color: var(--testo); }
+.rv-interruttore button[aria-pressed="true"] { background: var(--pannello); color: var(--testo); box-shadow: 0 1px 2px rgba(20, 24, 32, .18); }
+:root[data-tema="notturno"] .rv-interruttore button[aria-pressed="true"] { background: var(--bordo); box-shadow: none; }
+.rv-testa-lista { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; margin-bottom: 1rem; }
+
+/* ---- elenco di tipi o di buste: una riga ciascuno ---- */
+.rv-lista { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--bordo); }
+.rv-lista > li { border-bottom: 1px solid var(--bordo); }
+.rv-riga {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%;
+  padding: .85rem .5rem; border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  font-size: var(--rv-m); font-weight: 400; text-align: left; color: var(--testo);
+}
+.rv-riga:hover { background: var(--velo); }
+.rv-riga .nome { min-width: 0; overflow-wrap: anywhere; }
+.rv-riga .nome small { display: block; font-size: var(--rv-s); color: var(--discreto); }
+.rv-riga .stato { flex: none; display: inline-flex; align-items: center; gap: .4rem; font-size: var(--rv-b); font-weight: 600; font-variant-numeric: tabular-nums; }
+.rv-riga .stato small { font-size: var(--rv-s); font-weight: 400; color: var(--discreto); }
+.rv-riga.fatta { color: var(--discreto); }
+.rv-riga.fatta .stato { color: var(--ok-testo); }
+.rv-riga .ico.freccia { color: var(--bordo-forte); }
+.rv-senza { margin-top: 1rem; font-size: var(--rv-s); color: var(--discreto); }
+.rv-senza > summary { cursor: pointer; width: fit-content; }
+
+/* ---- composizione sicure / probabili / dubbie: una riga di testo e una barra ---- */
+.rv-comp { display: grid; gap: .6rem; }
+.rv-comp .fascia { display: flex; gap: 2px; height: 6px; border-radius: 3px; overflow: hidden; background: var(--velo2); }
+.rv-comp .fascia > span { flex-basis: 0; min-width: 3px; }
+.rv-comp .fascia .sicure { background: var(--livello-sicura); }
+.rv-comp .fascia .probabili { background: var(--livello-probabile); }
+.rv-comp .fascia .dubbie { background: var(--livello-dubbia); }
+.rv-comp ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0; padding: 0; list-style: none; font-size: var(--rv-s); color: var(--discreto); }
+.rv-comp li { display: inline-flex; align-items: center; gap: .4rem; }
+.rv-comp li::before { content: ""; width: .6rem; height: .6rem; border-radius: 2px; background: currentColor; }
+.rv-comp li.sicure { color: var(--livello-sicura); }
+.rv-comp li.probabili { color: var(--livello-probabile); }
+.rv-comp li.dubbie { color: var(--ambra); }
+.rv-comp li > span { color: var(--testo); }
+
+/* ---- comandi sul gruppo: una riga; se ci sono caselle spuntate diventa la riga dei selezionati ---- */
+.rv-gruppo { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; padding: .9rem 0; border-bottom: 1px solid var(--bordo); }
+.rv-gruppo .testo { margin-right: auto; font-weight: 600; }
+.rv-gruppo.selezione { margin: .5rem 0; padding: .7rem .9rem; border: 1px solid var(--accento); border-radius: var(--raggio); background: var(--accento-velo); position: sticky; top: .75rem; z-index: 3; }
+.rv-filtro { display: inline-flex; gap: .25rem; align-items: baseline; font-size: var(--rv-s); color: var(--discreto); }
+.rv-tastiera { margin: .75rem 0 0; font-size: var(--rv-s); color: var(--discreto); }
+.rv-tastiera > summary { cursor: pointer; width: fit-content; }
+.rv-tastiera p { margin: .4rem 0 0; max-width: 60ch; }
+
+/* ---- un caso: valore, perché, scelta ---- */
+.rv-caso { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); column-gap: .75rem; row-gap: .5rem; padding: 1.35rem 0; border-bottom: 1px solid var(--bordo); }
+.rv-caso:focus-visible { outline: 2px solid var(--accento); outline-offset: 4px; border-radius: 4px; }
+.rv-caso .sel { grid-row: 1; display: grid; place-items: start center; padding-top: .3rem; }
+.rv-caso .sel input { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: var(--accento-fondo); cursor: pointer; }
+.rv-caso > :not(.sel) { grid-column: 2; }
+.rv-caso .campo { margin: 0; font-size: var(--rv-s); font-weight: 600; color: var(--discreto); }
+.rv-caso .valore { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .6rem; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: var(--rv-b); line-height: 1.5; overflow-wrap: anywhere; }
+.rv-caso .valore .ico { color: var(--discreto); align-self: center; }
+.rv-caso .perche { margin: 0; max-width: 62ch; font-size: var(--rv-s); color: var(--discreto); }
+.rv-caso .dove { margin: 0; font-size: var(--rv-s); color: var(--discreto); }
+.rv-caso .scelta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .6rem; margin-top: .35rem; }
+.rv-caso .stato { margin-left: auto; display: inline-flex; align-items: center; gap: .35rem; font-size: var(--rv-s); font-weight: 600; color: var(--ambra); }
+.rv-caso .stato.fatto { color: var(--ok-testo); }
+.rv-caso .stato.nelfile { color: var(--info); }
+.rv-caso .scritta { width: 100%; max-width: 28rem; padding: .5rem .7rem; border: 1px solid var(--bordo-forte); border-radius: var(--raggio); background: var(--sfondo); color: var(--testo); font: inherit; font-size: var(--rv-b); }
+.rv-caso .scritta:focus { border-color: var(--accento); outline: 2px solid var(--accento-velo); }
+.rv-caso.deciso .valore { color: var(--discreto); }
+.rv-fascicoli { margin-top: .25rem; font-size: var(--rv-s); }
+.rv-fascicoli > summary { cursor: pointer; width: fit-content; color: var(--discreto); }
+.rv-fascicoli ul { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.rv-fascicoli li { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; padding: .5rem 0; border-top: 1px solid var(--bordo); }
+.rv-fascicoli .segnatura { flex: 1 1 14rem; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: var(--rv-s); font-weight: 400; }
+
+/* ---- fine di un tipo o di una busta ---- */
+.rv-fine { display: grid; justify-items: start; gap: 1.1rem; padding: 2.5rem 0 1rem; }
+.rv-fine .segno { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--ok-velo); color: var(--ok-testo); }
+.rv-fine .segno .ico { width: 1.5rem; height: 1.5rem; stroke-width: 2.2; }
+.rv-fine .rv-titolo { margin: 0; }
+.rv-fine .rv-lead { margin: 0; }
+.rv-fine .azioni { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: .5rem; }
+
+/* ---- piede di pagina: un solo passo avanti ---- */
+.rv-piede { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; margin-top: 2.5rem; }
+
+/* ---- schermi stretti: il menu diventa una riga che si apre ---- */
+@media (max-width: 62rem) {
+  .rv { grid-template-columns: minmax(0, 1fr); row-gap: 1.5rem; }
+  .rv-menu { position: static; gap: 1rem; }
+  .rv-menu > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 2.75rem; padding: .5rem .2rem; cursor: pointer; border-bottom: 1px solid var(--bordo); font-weight: 600; list-style: none; }
+  .rv-menu > summary::-webkit-details-marker { display: none; }
+  .rv-menu > summary .quota { font-size: var(--rv-s); font-weight: 400; color: var(--discreto); }
+  .rv-passo { min-height: 2.75rem; }
+  .rv-pagina { padding-bottom: 3rem; }
+  .rv-titolo { font-size: 1.5rem; }
+  .rv-riga { min-height: 2.75rem; padding-block: .75rem; }
+  .rv-bt { min-height: 2.75rem; }
+  .rv-interruttore button { min-height: 2.75rem; }
+}
+@media (max-width: 36rem) {
+  .rv-caso { grid-template-columns: 2.25rem minmax(0, 1fr); column-gap: .25rem; }
+  .rv-caso .sel { padding-top: 0; }
+  .rv-caso .sel input { width: 1.25rem; height: 1.25rem; }
+  .rv-caso .stato { margin-left: 0; flex-basis: 100%; }
+  .rv-bt.primario { width: 100%; }
+  .rv-gruppo .testo { flex-basis: 100%; }
+  .rv-gruppo .rv-bt, .rv-caso .scelta .rv-bt { flex: 1 1 40%; }
+}
+@media (prefers-reduced-motion: reduce) { .rv-barra > span { transition: none; } }

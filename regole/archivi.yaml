@@ -1,0 +1,45 @@
+# Come si riconosce la busta nella segnatura, archivio per archivio.
+# La chiave è un frammento del NOME DEL FILE (senza maiuscole né accenti), come in eccezioni.yaml.
+#
+#   buste:        sigle in più che indicano una busta. «m» riconosce «m.1», «m. 2» come busta.
+#   senza_buste:  vero se la segnatura di questo archivio non contiene la busta
+#                 (manoscritti, collocazioni): lo strumento non avvisa.
+#
+# Le sigle già note a tutti gli archivi: b., bb., bs., busta, cart., cartella, mazzo, filza, scatola;
+# m., mz., fz., aa. solo se dopo c'è altro. Lo strumento non modifica mai la segnatura.
+
+Tab ASTo:
+  buste: [m]
+  portale: Torino, Archivio di Stato
+
+Savona:
+  senza_buste: true
+  portale: Savona-Noli, Archivio Storico Diocesano
+
+Teresiana:
+  senza_buste: true
+  portale: Mantova, Biblioteca Comunale Teresiana
+
+# Confermati dal portale (7/12): il livello sopra il fascicolo è la serie o il manoscritto, non una busta.
+Trinity:
+  senza_buste: true
+  portale: Trinity College Dublin
+
+Genova:
+  senza_buste: true
+
+# Confermato dal portale (7/12): 69 manoscritti «b. N» direttamente sotto «Manoscritti», senza livello di busta.
+Archiginnasio:
+  senza_buste: true
+  portale: Bologna, Biblioteca Comunale dell’Archiginnasio
+
+# Nome dell'archivio nel portale (`portale:`): serve alla previsione per sapere quali schede ci sono già.
+# Un archivio senza `portale:` si analizza lo stesso, ma la previsione non dice quali schede sono già presenti.
+ASMo:
+  portale: Modena, Archivio di Stato
+
+ASDNa:
+  portale: Napoli, Archivio Storico Diocesano
+
+AGABo:
+  portale: Bologna, Archivio Generale Arcivescovile

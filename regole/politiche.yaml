@@ -1,0 +1,8 @@
+# Interruttori di comportamento: scelte editoriali del progetto (si compilano dal foglio «Decisioni per Arianna»
+# con `npm run decisioni-arianna -- importa <foglio.xlsx>`). Ogni chiave è facoltativa: se manca vale il comportamento di oggi.
+#
+nomeLuogo: proposta     # (7/12: il portale ha già 446 persone «Nome da Luogo»; riscriverle crea entità nuove)
+# valori: sicura | proposta — «Nome + particella + luogo» («Andrea di Domenico»): riscritto da solo (sicura) o solo proposto (proposta)
+# luoghiReligiosi: [Dio, Paola, Sales]   # i «luoghi» che sono attributi di un nome di religione: con questi la riscrittura è solo proposta
+# eccezioniOrdineSpente: []               # id di eccezioni d'ordine (eccezioni.yaml) da non applicare, per esempio teresiana-persone-per-ruolo
+# registrate: {}                          # risposte registrate che il motore non applica ancora (id decisione: risposta)

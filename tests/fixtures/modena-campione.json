@@ -1,0 +1,516 @@
+{
+  "descrizione": "Campione di righe reali per i test di regressione del collaudo (tests/collaudo.test.ts), senza bisogno del corpus. Righe di Modena: coppia grezzo (Tab ASMo.xlsx, già adattato alle 28 colonne) / normalizzato (ASMo Normalizzato.xlsx), solo la segnatura e i campi che servono. Righe di altri archivi: valori che i curatori hanno lasciato così e che lo strumento cambiava a torto (falsi positivi corretti nel Task 12): grezzo = normalizzato. «attesi»: ritrovata = lo strumento fa ciò che hanno fatto i curatori; discordante = entrambi cambiano, in modo diverso; mancata = cambiano i curatori, lo strumento no (al più propone); invariata = lo strumento non deve toccare la cella.",
+  "righe": [
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 2,
+      "regole": [
+        "testo.punto"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 1",
+        "regesto": "Nome del luogo di consumazione del reato: Modena\nTipo di reato: Magia\nApplicazione della tortura: no\nSentenza o decreto formale di spedizione: no\n"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 1",
+        "regesto": "Nome del luogo di consumazione del reato: Modena\nTipo di reato: Magia\nApplicazione della tortura: no\nSentenza o decreto formale di spedizione: no."
+      },
+      "attesi": {
+        "regesto": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 4,
+      "regole": [
+        "testo.punto"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 3",
+        "regesto": "Nome del luogo di consumazione del reato: Gorzano (Maranello)\nTipo di reato: Magia\nApplicazione della tortura: sì\nSentenza o decreto formale di spedizione: no"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 3",
+        "regesto": "Nome del luogo di consumazione del reato: Gorzano (Maranello)\nTipo di reato: Magia\nApplicazione della tortura: sì\nSentenza o decreto formale di spedizione: no."
+      },
+      "attesi": {
+        "regesto": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 11,
+      "regole": [
+        "testo.ordine"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 10",
+        "persone": "Verdena, Giuliano|Petregalli, Cosimo"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 10",
+        "persone": "Petregalli, Cosimo|Verdena, Giuliano"
+      },
+      "attesi": {
+        "persone": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 12,
+      "regole": [
+        "testo.ordine"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 11",
+        "luoghiCitati": "Modena|Nirano (Fiorano)|Campiglio (Vignola)"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 11",
+        "luoghiCitati": "Campiglio (Vignola)|Modena|Nirano (Fiorano)"
+      },
+      "attesi": {
+        "luoghiCitati": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 15,
+      "regole": [
+        "persona.nome-luogo"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 14",
+        "persone": "Beatrice da Vicenza"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 14",
+        "persone": "Vicenza, Beatrice da"
+      },
+      "attesi": {
+        "persone": "mancata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 20,
+      "regole": [
+        "testo.ordine"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 19",
+        "soggettario": "Magia|Censura"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 19",
+        "soggettario": "Censura|Magia"
+      },
+      "attesi": {
+        "soggettario": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 23,
+      "regole": [
+        "persona.nome-luogo"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 22",
+        "persone": "Giulia da Bologna"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 22",
+        "persone": "Bologna, Giulia da"
+      },
+      "attesi": {
+        "persone": "mancata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 38,
+      "regole": [
+        "testo.separatore"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 37",
+        "luoghiCitati": "Solignano Vecchio (Solignano Nuovo|Castelvetro di Modena)"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 37",
+        "luoghiCitati": "Solignano Vecchio (Solignano Nuovo; Castelvetro di Modena)"
+      },
+      "attesi": {
+        "luoghiCitati": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 69,
+      "regole": [
+        "testo.ordine"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 68",
+        "persone": "Biselli, Pietro Maria|Vignola, Giovanni Francesco|Gerli, Giovanni"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 2, fasc. 68",
+        "persone": "Biselli, Pietro Maria|Gerli, Giovanni|Vignola, Giovanni Francesco"
+      },
+      "attesi": {
+        "persone": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 91,
+      "regole": [
+        "testo.ordine"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 3, fasc. 13",
+        "soggettario": "Eresia|Bestemmia e miscredenza"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 3, fasc. 13",
+        "soggettario": "Bestemmia e miscredenza|Eresia"
+      },
+      "attesi": {
+        "soggettario": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 120,
+      "regole": [
+        "testo.ordine"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 3, fasc. 41",
+        "persone": "Spinelli, Alessandro|Caretti, Barbara|Scocci Francesco|Sacchi, Bernardina"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 3, fasc. 41",
+        "persone": "Caretti, Barbara|Francesco, Scocci|Sacchi, Bernardina|Spinelli, Alessandro"
+      },
+      "attesi": {
+        "persone": "discordante"
+      },
+      "nota": "I curatori hanno invertito «Scocci Francesco» in «Francesco, Scocci»: lo strumento ordina soltanto."
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 217,
+      "regole": [
+        "vocabolario.forma"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 6, fasc. 34",
+        "soggettario": "Eresia*"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 6, fasc. 34",
+        "soggettario": "Eresia"
+      },
+      "attesi": {
+        "soggettario": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 283,
+      "regole": [
+        "testo.separatore"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b.8, fasc. 19",
+        "soggettario": "Magia|Magia"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 8, fasc. 19",
+        "soggettario": "Magia"
+      },
+      "attesi": {
+        "soggettario": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 318,
+      "regole": [
+        "testo.separatore"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 10, fasc. 5",
+        "soggettario": "Bestemmia e miscredenza|Bestemmia e miscredenza"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 10, fasc. 5",
+        "soggettario": "Bestemmia e miscredenza"
+      },
+      "attesi": {
+        "soggettario": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 571,
+      "regole": [
+        "persona.nome-luogo"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 22, fasc. 26",
+        "persone": "Mosè di Abramo"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 22, fasc. 26",
+        "persone": "Abramo, Mosè di"
+      },
+      "attesi": {
+        "persone": "mancata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 584,
+      "regole": [
+        "testo.spazi"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 22, fasc. 39",
+        "luoghiCitati": "Camurana (Medolla)|Motta di Cavezzo  (Cavezzo)|Villafranca di Medolla (Medolla)"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 22, fasc. 39",
+        "luoghiCitati": "Camurana (Medolla)|Motta di Cavezzo (Cavezzo)|Villafranca di Medolla (Medolla)"
+      },
+      "attesi": {
+        "luoghiCitati": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 720,
+      "regole": [
+        "persona.virgola"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 29, fasc. 1",
+        "persone": "Silico, Fulvio|Torre,Federico"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 29, fasc. 1",
+        "persone": "Silico, Fulvio|Torre, Federico"
+      },
+      "attesi": {
+        "persone": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 820,
+      "regole": [
+        "persona.virgola"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 34, fasc. 1",
+        "persone": "Bisogni,Andrea"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 34, fasc. 1",
+        "persone": "Bisogni, Andrea"
+      },
+      "attesi": {
+        "persone": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 1058,
+      "regole": [
+        "testo.separatore"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 48, fasc. 12",
+        "persone": "Cotenna, Pellegrino|Guaitoli, Luca|"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 48, fasc. 12",
+        "persone": "Cotenna, Pellegrino|Guaitoli, Luca"
+      },
+      "attesi": {
+        "persone": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 1183,
+      "regole": [
+        "persona.nome-luogo"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 59, fasc. 3",
+        "persone": "Andrea di Domenico"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 59, fasc. 3",
+        "persone": "Domenico, Andrea di"
+      },
+      "attesi": {
+        "persone": "mancata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 1604,
+      "regole": [
+        "persona.nome-luogo"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 81, fasc. 22",
+        "persone": "Giovanni Battista di Giovanni Antonio"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 81, fasc. 22",
+        "persone": "Antonio, Giovanni Battista di Giovanni"
+      },
+      "attesi": {
+        "persone": "mancata"
+      },
+      "nota": "Patronimico riscritto come toponimo: lo fanno anche i curatori (da decidere con Stefano)."
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 3394,
+      "regole": [
+        "testo.spazi"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 189, fasc. 1",
+        "titolo": "Catalogus causarum expeditarum et pendentium in S. Offitio  Mutinae de anno 1714"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 189, fasc. 1",
+        "titolo": "Catalogus causarum expeditarum et pendentium in S. Offitio Mutinae de anno 1714"
+      },
+      "attesi": {
+        "titolo": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 3522,
+      "regole": [
+        "testo.spazi"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 195, fasc. 10",
+        "titolo": "In causa ghetti haebreorum Carpi prope monasterium monalium S.  Sebastiani dictae civitatis"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 195, fasc. 10",
+        "titolo": "In causa ghetti haebreorum Carpi prope monasterium monalium S. Sebastiani dictae civitatis"
+      },
+      "attesi": {
+        "titolo": "ritrovata"
+      }
+    },
+    {
+      "origine": "Tab ASMo.xlsx ↔ ASMo Normalizzato.xlsx",
+      "riga": 3927,
+      "regole": [
+        "persona.nome-luogo"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 211, fasc. 7",
+        "persone": "Geminiano da San Giuseppe"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio di Stato di Modena, Tribunale dell'Inquisizione di Modena, Processi, b. 211, fasc. 7",
+        "persone": "Giuseppe, Geminiano da San"
+      },
+      "attesi": {
+        "persone": "mancata"
+      },
+      "nota": "Nome di religione «da San Giuseppe»: «San Giuseppe» è nella lista dei luoghi (regole/luoghi.yaml, da Trama Lite), quindi dal Fix round 2 la riscrittura torna sicura («San Giuseppe, Geminiano da»); i curatori l'hanno riscritto in un altro modo («Giuseppe, Geminiano da San»): discordante, non falso positivo."
+    },
+    {
+      "origine": "Biblioteca Teresiana - Comunità Ebraica (1).xlsx",
+      "riga": 100,
+      "regole": [
+        "testo.spazi"
+      ],
+      "grezzo": {
+        "segnatura": "Biblioteca Teresiana di Mantova, Biblioteca Comunità Ebraica, III.C.14",
+        "titolo": "Peruš Dani'el ... Ḥavaṣṣelet ha-Šaron (Bibbia. Daniele), Venezia, 1591"
+      },
+      "normalizzato": {
+        "segnatura": "Biblioteca Teresiana di Mantova, Biblioteca Comunità Ebraica, III.C.14",
+        "titolo": "Peruš Dani'el ... Ḥavaṣṣelet ha-Šaron (Bibbia. Daniele), Venezia, 1591"
+      },
+      "attesi": {
+        "titolo": "invariata"
+      },
+      "nota": "Falso positivo corretto: lo spazio prima dei puntini di omissione («...») si toglieva."
+    },
+    {
+      "origine": "Biblioteca Teresiana - Comunità Ebraica (1).xlsx",
+      "riga": 353,
+      "regole": [
+        "testo.spazi"
+      ],
+      "grezzo": {
+        "segnatura": "Biblioteca Teresiana di Mantova, Biblioteca Comunità Ebraica, V.F.5",
+        "titolo": "Y. Caro, Šulḥan 'aruk ... Ḥošen ha-mišpaṭ, Praga, 1614"
+      },
+      "normalizzato": {
+        "segnatura": "Biblioteca Teresiana di Mantova, Biblioteca Comunità Ebraica, V.F.5",
+        "titolo": "Y. Caro, Šulḥan 'aruk ... Ḥošen ha-mišpaṭ, Praga, 1614"
+      },
+      "attesi": {
+        "titolo": "invariata"
+      },
+      "nota": "Falso positivo corretto: come sopra."
+    },
+    {
+      "origine": "Modello Modulo Savona rivisto.xlsx",
+      "riga": 62,
+      "regole": [
+        "persona.nome-luogo"
+      ],
+      "grezzo": {
+        "segnatura": "Archivio diocesano di Savona-Noli, Fondo Inquisizione 2, doc. 59",
+        "persone": "Padre Anselmo da Varese|Padre Gabriele da Savona"
+      },
+      "normalizzato": {
+        "segnatura": "Archivio diocesano di Savona-Noli, Fondo Inquisizione 2, doc. 59",
+        "persone": "Padre Anselmo da Varese|Padre Gabriele da Savona"
+      },
+      "attesi": {
+        "persone": "invariata"
+      },
+      "nota": "Falso positivo corretto: «Padre Anselmo da Varese» diventava «Varese, Padre Anselmo da». Estratto: due voci della cella (le altre, ordinate, cambierebbero per l'ordine alfabetico)."
+    },
+    {
+      "origine": "TAB Trinity College.xlsx",
+      "riga": 32,
+      "regole": [
+        "persona.nome-luogo"
+      ],
+      "grezzo": {
+        "segnatura": "Trinity College Dublin, ms. 1273",
+        "persone": "Conte di Carpegna"
+      },
+      "normalizzato": {
+        "segnatura": "Trinity College Dublin, ms. 1273",
+        "persone": "Conte di Carpegna"
+      },
+      "attesi": {
+        "persone": "invariata"
+      },
+      "nota": "Falso positivo corretto: «Conte di Carpegna» diventava «Carpegna, Conte di». Estratto: una voce della cella."
+    }
+  ]
+}

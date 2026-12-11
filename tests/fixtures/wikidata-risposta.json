@@ -1,0 +1,465 @@
+{
+ "entities": {
+  "Q3992": {
+   "id": "Q3992",
+   "labels": {
+    "en": {
+     "language": "en",
+     "value": "Liège"
+    },
+    "fr": {
+     "language": "fr",
+     "value": "Liège"
+    },
+    "de": {
+     "language": "de",
+     "value": "Lüttich"
+    },
+    "it": {
+     "language": "it",
+     "value": "Liegi"
+    },
+    "nl": {
+     "language": "nl",
+     "value": "Luik"
+    }
+   },
+   "aliases": {
+    "fr": [
+     {
+      "language": "fr",
+      "value": "La ville aux 100 clochers"
+     },
+     {
+      "language": "fr",
+      "value": "La fille ainée de Rome"
+     },
+     {
+      "language": "fr",
+      "value": "Fille de l'Église romaine"
+     },
+     {
+      "language": "fr",
+      "value": "Cité Ardente"
+     },
+     {
+      "language": "fr",
+      "value": "Cité Mosane"
+     },
+     {
+      "language": "fr",
+      "value": "Athènes du Nord"
+     }
+    ],
+    "nl": [
+     {
+      "language": "nl",
+      "value": "Liège"
+     }
+    ],
+    "en": [
+     {
+      "language": "en",
+      "value": "Lîdje"
+     },
+     {
+      "language": "en",
+      "value": "Luik"
+     },
+     {
+      "language": "en",
+      "value": "Luuk"
+     },
+     {
+      "language": "en",
+      "value": "Lüttich"
+     }
+    ],
+    "de": [
+     {
+      "language": "de",
+      "value": "Liège"
+     },
+     {
+      "language": "de",
+      "value": "Luik"
+     },
+     {
+      "language": "de",
+      "value": "Liége"
+     },
+     {
+      "language": "de",
+      "value": "Lîdje"
+     }
+    ]
+   },
+   "claims": {
+    "P625": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P625",
+       "hash": "424f83a2251e13e52fe255a1357286d5a86806a6",
+       "datavalue": {
+        "value": {
+         "latitude": 50.639722222222225,
+         "longitude": 5.570555555555556,
+         "altitude": null,
+         "precision": 0.0002777777777777778,
+         "globe": "http://www.wikidata.org/entity/Q2"
+        },
+        "type": "globecoordinate"
+       },
+       "datatype": "globe-coordinate"
+      }
+     }
+    ],
+    "P1705": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1705",
+       "hash": "70469299492a013ec76fc549adca53ed40120e55",
+       "datavalue": {
+        "value": {
+         "text": "Liège",
+         "language": "fr"
+        },
+        "type": "monolingualtext"
+       },
+       "datatype": "monolingualtext"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1705",
+       "hash": "0684fc53a28205d2dd2257a47ee4ede74d2453e9",
+       "datavalue": {
+        "value": {
+         "text": "Lîdje",
+         "language": "wa"
+        },
+        "type": "monolingualtext"
+       },
+       "datatype": "monolingualtext"
+      }
+     }
+    ],
+    "P17": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "c2859f311753176d6bdfa7da54ceeeac7acb52c8",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 31,
+         "id": "Q31"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "3c20056563428b0c0e123d15e8f1da11b9019c09",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 71084,
+         "id": "Q71084"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "3bc5e67bb05cb77bb391b3a251e3c4ba6979fa80",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 58296,
+         "id": "Q58296"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "1a3215f93c2ae7d06f17c76aa960547bbd849ffb",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 12548,
+         "id": "Q12548"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "6a6f4705b9c85d1e3844e236034642a2f3cdd027",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 175211,
+         "id": "Q175211"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "1b11ce30a5a0dda0b9bbe9de985f9bae149ce271",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 153080,
+         "id": "Q153080"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "77ccd56d984a5fdb4ce0f7eb29f81fdb1805eeaf",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 6673921,
+         "id": "Q6673921"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "bae0c8646db91003f2614e5a44aa0f01953415e5",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 468902,
+         "id": "Q468902"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "ecbaaceaeb6da810c4badcc28fe967096e8cc0f3",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 146246,
+         "id": "Q146246"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     }
+    ]
+   }
+  },
+  "Q31": {
+   "id": "Q31",
+   "labels": {
+    "nl": {
+     "language": "nl",
+     "value": "België"
+    },
+    "de": {
+     "language": "de",
+     "value": "Belgien"
+    },
+    "en": {
+     "language": "en",
+     "value": "Belgium"
+    },
+    "fr": {
+     "language": "fr",
+     "value": "Belgique"
+    },
+    "it": {
+     "language": "it",
+     "value": "Belgio"
+    }
+   },
+   "aliases": {
+    "fr": [
+     {
+      "language": "fr",
+      "value": "Royaume de Belgique"
+     },
+     {
+      "language": "fr",
+      "value": "Belg."
+     }
+    ],
+    "en": [
+     {
+      "language": "en",
+      "value": "Kingdom of Belgium"
+     }
+    ],
+    "nl": [
+     {
+      "language": "nl",
+      "value": "Koninkrijk België"
+     },
+     {
+      "language": "nl",
+      "value": "Belgie"
+     }
+    ],
+    "de": [
+     {
+      "language": "de",
+      "value": "Königreich Belgien"
+     }
+    ],
+    "it": [
+     {
+      "language": "it",
+      "value": "Regno del Belgio"
+     }
+    ]
+   },
+   "claims": {
+    "P297": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P297",
+       "hash": "99ff1ac411cad26fc342ac6615ef6c927bd6352f",
+       "datavalue": {
+        "value": "BE",
+        "type": "string"
+       },
+       "datatype": "external-id"
+      }
+     }
+    ],
+    "P625": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P625",
+       "hash": "6a8256b2d98cd0e9fa4f3314ea09bffdd16ff4df",
+       "datavalue": {
+        "value": {
+         "latitude": 50.641111111111,
+         "longitude": 4.6680555555556,
+         "altitude": null,
+         "precision": 0.00027777777777778,
+         "globe": "http://www.wikidata.org/entity/Q2"
+        },
+        "type": "globecoordinate"
+       },
+       "datatype": "globe-coordinate"
+      }
+     }
+    ],
+    "P1705": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1705",
+       "hash": "6cdd7ab040cb7c1e0879fb614db0ffa40c2b4de1",
+       "datavalue": {
+        "value": {
+         "text": "Koninkrijk België",
+         "language": "nl"
+        },
+        "type": "monolingualtext"
+       },
+       "datatype": "monolingualtext"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1705",
+       "hash": "8624a97187aa55705bd634ed878e1125689bb181",
+       "datavalue": {
+        "value": {
+         "text": "Royaume de Belgique",
+         "language": "fr"
+        },
+        "type": "monolingualtext"
+       },
+       "datatype": "monolingualtext"
+      }
+     },
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P1705",
+       "hash": "4bcc757eb838183f147f5872b9c247af71a5a340",
+       "datavalue": {
+        "value": {
+         "text": "Königreich Belgien",
+         "language": "de"
+        },
+        "type": "monolingualtext"
+       },
+       "datatype": "monolingualtext"
+      }
+     }
+    ],
+    "P17": [
+     {
+      "mainsnak": {
+       "snaktype": "value",
+       "property": "P17",
+       "hash": "c2859f311753176d6bdfa7da54ceeeac7acb52c8",
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 31,
+         "id": "Q31"
+        },
+        "type": "wikibase-entityid"
+       },
+       "datatype": "wikibase-item"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

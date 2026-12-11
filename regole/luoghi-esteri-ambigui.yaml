@@ -1,0 +1,8 @@
+# Toponimi italiani che sono anche città estere (Barcellona Pozzo di Gotto/Barcellona, Augusta SR/Augsburg…).
+# Non si correggono mai da soli: la forma straniera è solo proposta (dubbia) e chi cura decide se il luogo è italiano o estero.
+# Formato: nome italiano: forma «Locale (Italiano)» da proporre. Le forme straniere vanno aggiunte a luoghi-esteri.yaml.
+Augusta: "Augsburg (Augusta)"
+Barcellona: "Barcelona (Barcellona)"
+Valenza: "València (Valenza)"
+Ragusa: "Dubrovnik (Ragusa)"
+Candia: "Irákleio (Candia)"

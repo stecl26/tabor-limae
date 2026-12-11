@@ -1,0 +1,28 @@
+# Quanto si può credere alla previsione d'impatto, colonna per colonna.
+# Livelli: verificata (la controprova col portale la conferma), plausibile (coincide nei casi misurati ma con eccezioni note),
+# non-verificata (non si sa o il portale fa altro). Un campo assente vale non-verificata.
+# Fonte: docs/portale-controprova-2026-12-07.md. Nessun campo è «verificata» finché i gestori del portale non rispondono (spazi, forma dei luoghi).
+persone:
+  livello: non-verificata
+  nota: "Le liste coincidono a meno dell'ordine, ma il portale ha riscritto alcune forme dei nomi; da verificare."
+luoghiCitati:
+  livello: plausibile
+  nota: "Quasi sempre uguali al file; gli spazi ai bordi non sono prevedibili (evidenza mista)."
+luogoProduzione:
+  livello: plausibile
+  nota: "Uguale al file in oltre il 99,9 % dei casi abbinati; gli spazi ai bordi non sono prevedibili."
+luogoConservazione:
+  livello: non-verificata
+  nota: "Il portale non importa la cella come luogo: usa un soggetto conservatore."
+soggettoProduttore:
+  livello: non-verificata
+  nota: "Il portale sostituisce le forme (es. «Tribunale dell'Inquisizione di Bologna»)."
+soggettiCitati:
+  livello: non-verificata
+  nota: "Come per il soggetto produttore: forme sostituite dal portale."
+soggettario:
+  livello: plausibile
+  nota: "Coincide dopo gli spazi; nel portale ci sono forme doppie («Clero», «Crimini sessuali») e refusi."
+eventi:
+  livello: non-verificata
+  nota: "Nel portale ci sono solo 3 eventi: non c'è base per prevedere."

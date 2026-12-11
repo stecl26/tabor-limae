@@ -1,0 +1,14 @@
+node_modules
+dist
+.superpowers
+.DS_Store
+corpus-report.md
+collaudo-report.md
+rapporto-dati.json
+reports/
+anagrafe/.avanzamento.json
+anagrafe/.forme-corpus.txt
+PRODUCT.md
+.impeccable/
+.tear-failures/
+Icon?

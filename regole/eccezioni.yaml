@@ -1,0 +1,21 @@
+# Eccezioni legittime: si segnalano come note, non come errori.
+- id: giunta-giurisdizione-genova
+  campo: soggettoProduttore
+  valore: Giunta di giurisdizione (Genova)
+  nota: Soggetto produttore non inquisitoriale; l'Inquisizione di riferimento va nei soggetti citati.
+- id: senato-nizza
+  campo: soggettoProduttore
+  valore: Senato di Nizza
+  nota: Soggetto produttore non inquisitoriale; l'Inquisizione di riferimento va nei soggetti citati.
+- id: dublino-trinity
+  campo: luogoConservazione
+  valore: Dublino
+  archivio: Trinity
+  nota: Documenti conservati in una biblioteca di altra città (Trinity College).
+# Eccezioni d'ordine: in questo archivio le voci del campo hanno un ordine proprio e l'ordine alfabetico non si applica
+# (gli altri controlli del campo restano). Chiavi: id, archivio (frammento del nome del file), campo, ordine: nessuno, motivo.
+- id: teresiana-persone-per-ruolo
+  archivio: Teresiana - Comunità Ebraica
+  campo: persone
+  ordine: nessuno
+  motivo: Le persone sono elencate per ruolo (Autore, Editore/stampatore, Possessore, Censore) in tutte le 366 celle con più voci.

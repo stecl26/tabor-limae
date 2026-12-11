@@ -1,0 +1,19 @@
+# Correzioni a mano dell'anagrafe dei luoghi italiani, lette da `npm run anagrafe-it` (strumenti/collaudo/anagrafe-controllo-it.ts).
+# Sopravvivono alle rigenerazioni: ogni voce è una decisione presa guardando il corpus.
+# Per Arianna basta il comune: dove la frazione non è in nessuna fonte, valgono le coordinate del comune (GeoNames, `IT.txt`).
+
+# Nome citato → nome ufficiale (GeoNames) del comune, usato per il luogo intero o per ciò che sta tra parentesi.
+alias:
+  Fiorano: Fiorano Modenese
+  Castelnuovo in Garfagnana: Castelnuovo di Garfagnana
+  Castel d'Ajano: Castel d'Aiano
+  Vagli di Sotto: Vagli Sotto
+  Bagnocavallo: Bagnacavallo
+
+# Luogo citato (di solito una frazione assente da GeoNames) → comune ufficiale di cui si usano le coordinate.
+comuneDi:
+  Nicciano in Garfagnana: Castelnuovo di Garfagnana
+  Montalfonso (Castelnuovo in Garfagnana): Castelnuovo di Garfagnana
+  Torrite (Castelnuovo in Garfagnana): Castelnuovo di Garfagnana
+  Vagli di Sopra: Vagli Sotto
+  Villa d'Ajano (Castel d'Ajano): Castel d'Aiano
